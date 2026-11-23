@@ -1,59 +1,59 @@
 {
   "packName": "Casque audio",
-  "totalArticles": 12176,
-  "topSellersCount": 3296,
+  "totalArticles": 11908,
+  "topSellersCount": 2955,
   "topPct": 21,
-  "midPct": 31,
-  "lowPct": 48,
+  "midPct": 30,
+  "lowPct": 49,
   "ranking": [
     {
-      "name": "Cdiscount",
-      "topSellerArticles": 4540,
-      "potentialPct": 63
+      "name": "Darty",
+      "topSellerArticles": 5052,
+      "potentialPct": 58
     },
     {
       "name": "Rue Du Commerce",
-      "topSellerArticles": 4406,
+      "topSellerArticles": 4307,
       "potentialPct": 64
     },
     {
-      "name": "Darty",
-      "topSellerArticles": 4217,
+      "name": "Cdiscount",
+      "topSellerArticles": 4111,
       "potentialPct": 65
     },
     {
       "name": "Carrefour",
-      "topSellerArticles": 3046,
+      "topSellerArticles": 3016,
       "potentialPct": 75
     },
     {
       "name": "Fnac",
-      "topSellerArticles": 2617,
-      "potentialPct": 79
+      "topSellerArticles": 2645,
+      "potentialPct": 78
     },
     {
       "name": "Boulanger",
-      "topSellerArticles": 1308,
+      "topSellerArticles": 1273,
       "potentialPct": 89
     },
     {
-      "name": "But",
-      "topSellerArticles": 563,
+      "name": "Auchan",
+      "topSellerArticles": 542,
       "potentialPct": 95
     },
     {
-      "name": "Auchan",
-      "topSellerArticles": 536,
+      "name": "But",
+      "topSellerArticles": 511,
       "potentialPct": 96
     },
     {
       "name": "Conforama",
-      "topSellerArticles": 276,
+      "topSellerArticles": 262,
       "potentialPct": 98
     },
     {
       "name": "Amazon",
-      "topSellerArticles": 214,
+      "topSellerArticles": 185,
       "potentialPct": 98
     }
   ]

@@ -1,49 +1,49 @@
 {
   "packName": "Sac à dos",
-  "totalArticles": 2415,
-  "topSellersCount": 1198,
-  "topPct": 28,
+  "totalArticles": 2445,
+  "topSellersCount": 1166,
+  "topPct": 27,
   "midPct": 33,
-  "lowPct": 39,
+  "lowPct": 40,
   "ranking": [
     {
       "name": "Alpiniste",
-      "topSellerArticles": 1621,
+      "topSellerArticles": 1631,
       "potentialPct": 33
     },
     {
       "name": "Snowleader",
-      "topSellerArticles": 1490,
-      "potentialPct": 38
+      "topSellerArticles": 1536,
+      "potentialPct": 37
     },
     {
       "name": "Alltricks",
-      "topSellerArticles": 771,
-      "potentialPct": 68
+      "topSellerArticles": 733,
+      "potentialPct": 70
     },
     {
       "name": "Trekkinn",
-      "topSellerArticles": 683,
-      "potentialPct": 72
+      "topSellerArticles": 707,
+      "potentialPct": 71
     },
     {
       "name": "Ekosport",
-      "topSellerArticles": 667,
-      "potentialPct": 72
+      "topSellerArticles": 653,
+      "potentialPct": 73
     },
     {
       "name": "Glisshop",
-      "topSellerArticles": 345,
+      "topSellerArticles": 333,
       "potentialPct": 86
     },
     {
       "name": "Hardloop",
-      "topSellerArticles": 291,
-      "potentialPct": 88
+      "topSellerArticles": 277,
+      "potentialPct": 89
     },
     {
       "name": "Irun",
-      "topSellerArticles": 178,
+      "topSellerArticles": 174,
       "potentialPct": 93
     }
   ]

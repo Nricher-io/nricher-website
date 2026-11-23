@@ -1,55 +1,55 @@
 {
   "packName": "Ordinateur portable",
-  "totalArticles": 12396,
-  "topSellersCount": 3120,
-  "topPct": 23,
-  "midPct": 30,
+  "totalArticles": 15931,
+  "topSellersCount": 3900,
+  "topPct": 22,
+  "midPct": 31,
   "lowPct": 47,
   "ranking": [
     {
       "name": "Cdiscount",
-      "topSellerArticles": 5254,
-      "potentialPct": 58
+      "topSellerArticles": 6975,
+      "potentialPct": 56
     },
     {
       "name": "Fnac",
-      "topSellerArticles": 3180,
-      "potentialPct": 74
+      "topSellerArticles": 3700,
+      "potentialPct": 77
     },
     {
       "name": "Rue Du Commerce",
-      "topSellerArticles": 2570,
+      "topSellerArticles": 3314,
+      "potentialPct": 79
+    },
+    {
+      "name": "Darty",
+      "topSellerArticles": 3294,
       "potentialPct": 79
     },
     {
       "name": "Boulanger",
-      "topSellerArticles": 2513,
+      "topSellerArticles": 3242,
       "potentialPct": 80
-    },
-    {
-      "name": "Darty",
-      "topSellerArticles": 2074,
-      "potentialPct": 83
     },
     {
       "name": "Carrefour",
       "topSellerArticles": 1786,
-      "potentialPct": 86
+      "potentialPct": 89
     },
     {
       "name": "Conforama",
-      "topSellerArticles": 524,
-      "potentialPct": 96
+      "topSellerArticles": 440,
+      "potentialPct": 97
     },
     {
       "name": "Auchan",
-      "topSellerArticles": 246,
+      "topSellerArticles": 348,
       "potentialPct": 98
     },
     {
       "name": "But",
-      "topSellerArticles": 76,
-      "potentialPct": 99
+      "topSellerArticles": 57,
+      "potentialPct": 100
     },
     {
       "name": "Amazon",

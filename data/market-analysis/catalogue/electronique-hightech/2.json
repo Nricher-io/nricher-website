@@ -1,64 +1,64 @@
 {
   "packName": "Télévision",
-  "totalArticles": 4444,
-  "topSellersCount": 1426,
-  "topPct": 23,
-  "midPct": 30,
-  "lowPct": 47,
+  "totalArticles": 4216,
+  "topSellersCount": 1494,
+  "topPct": 25,
+  "midPct": 29,
+  "lowPct": 46,
   "ranking": [
     {
       "name": "Fnac",
-      "topSellerArticles": 2044,
-      "potentialPct": 54
+      "topSellerArticles": 2000,
+      "potentialPct": 53
     },
     {
       "name": "Carrefour",
-      "topSellerArticles": 1469,
-      "potentialPct": 67
-    },
-    {
-      "name": "Cdiscount",
-      "topSellerArticles": 1394,
-      "potentialPct": 69
-    },
-    {
-      "name": "Rue Du Commerce",
-      "topSellerArticles": 1111,
-      "potentialPct": 75
+      "topSellerArticles": 1427,
+      "potentialPct": 66
     },
     {
       "name": "Darty",
-      "topSellerArticles": 871,
-      "potentialPct": 80
+      "topSellerArticles": 1358,
+      "potentialPct": 68
+    },
+    {
+      "name": "Cdiscount",
+      "topSellerArticles": 1350,
+      "potentialPct": 68
+    },
+    {
+      "name": "Rue Du Commerce",
+      "topSellerArticles": 1060,
+      "potentialPct": 75
     },
     {
       "name": "Boulanger",
       "topSellerArticles": 757,
-      "potentialPct": 83
+      "potentialPct": 82
     },
     {
       "name": "Conforama",
-      "topSellerArticles": 602,
-      "potentialPct": 86
-    },
-    {
-      "name": "But",
-      "topSellerArticles": 389,
-      "potentialPct": 91
+      "topSellerArticles": 547,
+      "potentialPct": 87
     },
     {
       "name": "Auchan",
-      "topSellerArticles": 381,
-      "potentialPct": 91
+      "topSellerArticles": 420,
+      "potentialPct": 90
+    },
+    {
+      "name": "But",
+      "topSellerArticles": 325,
+      "potentialPct": 92
     },
     {
       "name": "Amazon",
-      "topSellerArticles": 71,
-      "potentialPct": 98
+      "topSellerArticles": 51,
+      "potentialPct": 99
     },
     {
       "name": "Underdog",
-      "topSellerArticles": 38,
+      "topSellerArticles": 36,
       "potentialPct": 99
     }
   ]

@@ -1,59 +1,59 @@
 {
   "packName": "Tablette",
-  "totalArticles": 4855,
-  "topSellersCount": 1635,
-  "topPct": 27,
+  "totalArticles": 5262,
+  "topSellersCount": 1727,
+  "topPct": 25,
   "midPct": 33,
-  "lowPct": 40,
+  "lowPct": 42,
   "ranking": [
     {
       "name": "Cdiscount",
-      "topSellerArticles": 2212,
+      "topSellerArticles": 2404,
       "potentialPct": 54
     },
     {
-      "name": "Carrefour",
-      "topSellerArticles": 1607,
-      "potentialPct": 67
+      "name": "Fnac",
+      "topSellerArticles": 1784,
+      "potentialPct": 66
     },
     {
-      "name": "Rue Du Commerce",
-      "topSellerArticles": 1549,
+      "name": "Carrefour",
+      "topSellerArticles": 1706,
       "potentialPct": 68
     },
     {
-      "name": "Fnac",
-      "topSellerArticles": 1463,
+      "name": "Rue Du Commerce",
+      "topSellerArticles": 1574,
       "potentialPct": 70
     },
     {
+      "name": "Auchan",
+      "topSellerArticles": 879,
+      "potentialPct": 83
+    },
+    {
       "name": "Boulanger",
-      "topSellerArticles": 646,
+      "topSellerArticles": 683,
       "potentialPct": 87
     },
     {
-      "name": "Auchan",
-      "topSellerArticles": 482,
-      "potentialPct": 90
-    },
-    {
       "name": "Darty",
-      "topSellerArticles": 333,
+      "topSellerArticles": 387,
       "potentialPct": 93
     },
     {
       "name": "But",
-      "topSellerArticles": 159,
+      "topSellerArticles": 144,
       "potentialPct": 97
     },
     {
       "name": "Conforama",
-      "topSellerArticles": 82,
+      "topSellerArticles": 115,
       "potentialPct": 98
     },
     {
       "name": "Amazon",
-      "topSellerArticles": 54,
+      "topSellerArticles": 64,
       "potentialPct": 99
     }
   ]

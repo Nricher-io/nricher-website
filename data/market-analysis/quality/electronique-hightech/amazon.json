@@ -1,35 +1,35 @@
 {
   "slug": "amazon",
   "name": "Amazon",
-  "articlesAnalysed": 51,
-  "qualityScore": 70,
+  "articlesAnalysed": 223657,
+  "qualityScore": 67,
   "globalGrades": {
     "Aplus": 0,
-    "A": 18,
-    "B": 24,
-    "C": 33,
-    "D": 20,
-    "E": 4,
-    "F": 2
+    "A": 20,
+    "B": 11,
+    "C": 41,
+    "D": 12,
+    "E": 8,
+    "F": 7
   },
   "criteriaGrades": {
     "Titre": {
-      "Aplus": 80,
-      "A": 10,
-      "B": 4,
-      "C": 4,
-      "D": 0,
-      "E": 0,
-      "F": 2
+      "Aplus": 65,
+      "A": 9,
+      "B": 8,
+      "C": 10,
+      "D": 4,
+      "E": 2,
+      "F": 3
     },
     "Image": {
-      "Aplus": 47,
-      "A": 2,
-      "B": 0,
-      "C": 0,
+      "Aplus": 55,
+      "A": 9,
+      "B": 7,
+      "C": 6,
       "D": 0,
-      "E": 0,
-      "F": 51
+      "E": 6,
+      "F": 15
     },
     "Vidéo": {
       "Aplus": 0,
@@ -41,13 +41,13 @@
       "F": 100
     },
     "Description": {
-      "Aplus": 31,
-      "A": 10,
-      "B": 8,
-      "C": 20,
-      "D": 10,
-      "E": 6,
-      "F": 16
+      "Aplus": 23,
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 3,
+      "E": 4,
+      "F": 57
     }
   }
 }

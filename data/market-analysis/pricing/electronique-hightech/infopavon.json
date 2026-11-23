@@ -1,234 +1,234 @@
 {
   "slug": "infopavon",
   "name": "Infopavon",
-  "priceIndex": 107,
+  "priceIndex": 101,
   "weeks": [
-    "2026-05-26",
-    "2026-06-02",
-    "2026-06-09",
-    "2026-06-16",
-    "2026-06-23",
-    "2026-06-30"
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17"
   ],
   "competitorTrends": [
     {
       "name": "Allobebe",
       "piHistory": [
-        121,
         135,
-        124,
-        119,
-        120,
-        139
+        136,
+        135,
+        135,
+        135,
+        136
       ]
     },
     {
       "name": "Amazon",
       "piHistory": [
-        129,
+        127,
+        130,
         126,
-        132,
-        133,
-        126,
-        126
+        127,
+        131,
+        127
+      ]
+    },
+    {
+      "name": "Andlight",
+      "piHistory": [
+        121,
+        124,
+        121,
+        124,
+        113,
+        114
       ]
     },
     {
       "name": "Aubert",
       "piHistory": [
-        126,
         125,
-        122,
+        114,
         123,
-        123,
-        123
+        135,
+        130,
+        127
       ]
     },
     {
       "name": "Auchan",
       "piHistory": [
-        113,
-        110,
-        115,
-        112,
-        115,
-        112
+        103,
+        104,
+        105,
+        106,
+        106,
+        106
+      ]
+    },
+    {
+      "name": "Aurlane",
+      "piHistory": [
+        141,
+        152,
+        151,
+        150,
+        null,
+        152
       ]
     },
     {
       "name": "Autourdebebe",
       "piHistory": [
-        132,
-        132,
-        134,
-        137,
-        142,
-        135
+        122,
+        127,
+        121,
+        122,
+        127,
+        124
       ]
     },
     {
       "name": "Avenuedesjeux",
       "piHistory": [
-        141,
-        140,
-        141,
-        140,
+        136,
         139,
-        143
+        136,
+        137,
+        155,
+        171
       ]
     },
     {
       "name": "BCDjeux",
       "piHistory": [
+        126,
+        125,
+        124,
+        124,
         127,
-        127,
-        128,
-        129,
-        128,
-        129
+        125
       ]
     },
     {
       "name": "BUT",
       "piHistory": [
+        105,
         113,
-        116,
-        116,
+        106,
+        106,
         111,
-        110,
-        106
+        107
       ]
     },
     {
       "name": "Bambinou",
       "piHistory": [
-        155,
-        156,
-        158,
+        148,
+        147,
         150,
-        151,
-        145
-      ]
-    },
-    {
-      "name": "Bebe9",
-      "piHistory": [
-        116,
-        107,
-        104,
-        105,
-        107,
-        110
+        147,
+        166,
+        146
       ]
     },
     {
       "name": "Berceaumagique",
       "piHistory": [
-        128,
         127,
-        132,
-        129,
-        131,
-        131
+        127,
+        126,
+        127,
+        128,
+        126
       ]
     },
     {
       "name": "Boulanger",
       "piHistory": [
-        111,
-        110,
-        113,
-        111,
         112,
+        114,
+        113,
+        114,
+        110,
         112
       ]
     },
     {
-      "name": "Bricorama",
+      "name": "Boulanger - Reconditionné",
+      "piHistory": [
+        110,
+        null,
+        116,
+        null,
+        94,
+        94
+      ]
+    },
+    {
+      "name": "Bruneau",
+      "piHistory": [
+        116,
+        111,
+        102,
+        104,
+        102,
+        115
+      ]
+    },
+    {
+      "name": "Bureau_Vallee",
       "piHistory": [
         125,
-        116,
-        120,
-        136,
-        138,
-        129
+        130,
+        130,
+        129,
+        126,
+        126
       ]
     },
     {
       "name": "CDiscount",
       "piHistory": [
-        114,
-        114,
-        114,
+        111,
         113,
-        115,
-        114
+        113,
+        113,
+        113,
+        113
       ]
     },
     {
       "name": "Carrefour",
       "piHistory": [
         109,
-        109,
-        110,
-        109,
-        109,
-        108
+        108,
+        106,
+        106,
+        105,
+        106
       ]
     },
     {
       "name": "Castorama",
       "piHistory": [
         108,
-        112,
-        115,
-        116,
-        115,
-        113
+        111,
+        110,
+        110,
+        111,
+        111
       ]
     },
     {
       "name": "Conforama",
       "piHistory": [
-        103,
-        109,
-        107,
-        109,
-        112,
-        109
-      ]
-    },
-    {
-      "name": "Darty",
-      "piHistory": [
-        103,
-        103,
-        103,
-        103,
-        103,
-        102
-      ]
-    },
-    {
-      "name": "Electromenager_compare",
-      "piHistory": [
-        114,
-        113,
-        118,
-        115,
-        115,
-        116
-      ]
-    },
-    {
-      "name": "Fnac",
-      "piHistory": [
+        106,
         111,
-        110,
-        112,
-        112,
+        108,
         109,
-        109
+        113,
+        107
       ]
     }
   ],
@@ -236,38 +236,59 @@
   "pairwise": [
     {
       "pack": "Smartphone",
-      "priceIndex": 107,
-      "lowerPct": 34,
-      "equalPct": 4,
-      "higherPct": 62
+      "matched": 99,
+      "priceIndex": 103,
+      "lowerPct": 31,
+      "equalPct": 0,
+      "higherPct": 69
     },
     {
       "pack": "Ordinateur portable",
-      "priceIndex": 116,
-      "lowerPct": 20,
-      "equalPct": 10,
-      "higherPct": 70
+      "matched": 12,
+      "priceIndex": 98,
+      "lowerPct": 40,
+      "equalPct": 0,
+      "higherPct": 60
     },
     {
       "pack": "Télévision",
-      "priceIndex": 79,
-      "lowerPct": 60,
-      "equalPct": 20,
-      "higherPct": 20
+      "matched": 20,
+      "priceIndex": 100,
+      "lowerPct": 50,
+      "equalPct": 11,
+      "higherPct": 39
     },
     {
       "pack": "Casque audio",
-      "priceIndex": 104,
-      "lowerPct": 46,
-      "equalPct": 5,
-      "higherPct": 49
+      "matched": 159,
+      "priceIndex": 100,
+      "lowerPct": 59,
+      "equalPct": 1,
+      "higherPct": 40
     },
     {
       "pack": "Tablette",
-      "priceIndex": 87,
-      "lowerPct": 46,
+      "matched": 65,
+      "priceIndex": 102,
+      "lowerPct": 40,
+      "equalPct": 6,
+      "higherPct": 54
+    },
+    {
+      "pack": "Ordinateur de bureau",
+      "matched": 4,
+      "priceIndex": 98,
+      "lowerPct": 50,
+      "equalPct": 0,
+      "higherPct": 50
+    },
+    {
+      "pack": "Enceinte audio",
+      "matched": 61,
+      "priceIndex": 98,
+      "lowerPct": 65,
       "equalPct": 1,
-      "higherPct": 52
+      "higherPct": 34
     }
   ]
 }

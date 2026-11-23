@@ -1,15 +1,15 @@
 {
   "slug": "glisshop",
   "name": "Glisshop",
-  "articlesAnalysed": 29591,
-  "qualityScore": 65,
+  "articlesAnalysed": 29621,
+  "qualityScore": 66,
   "globalGrades": {
     "Aplus": 0,
     "A": 6,
-    "B": 16,
-    "C": 45,
-    "D": 22,
-    "E": 9,
+    "B": 17,
+    "C": 44,
+    "D": 21,
+    "E": 8,
     "F": 2
   },
   "criteriaGrades": {
@@ -20,15 +20,15 @@
       "C": 19,
       "D": 17,
       "E": 17,
-      "F": 26
+      "F": 25
     },
     "Image": {
-      "Aplus": 41,
+      "Aplus": 42,
       "A": 13,
       "B": 11,
       "C": 14,
       "D": 0,
-      "E": 17,
+      "E": 16,
       "F": 4
     },
     "Vidéo": {
@@ -44,8 +44,8 @@
       "Aplus": 63,
       "A": 10,
       "B": 8,
-      "C": 9,
-      "D": 4,
+      "C": 10,
+      "D": 3,
       "E": 3,
       "F": 3
     }

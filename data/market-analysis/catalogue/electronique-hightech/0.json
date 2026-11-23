@@ -1,59 +1,59 @@
 {
   "packName": "Smartphone",
-  "totalArticles": 18142,
-  "topSellersCount": 5941,
-  "topPct": 25,
-  "midPct": 31,
-  "lowPct": 44,
+  "totalArticles": 17842,
+  "topSellersCount": 5877,
+  "topPct": 24,
+  "midPct": 30,
+  "lowPct": 46,
   "ranking": [
     {
       "name": "Cdiscount",
-      "topSellerArticles": 9059,
-      "potentialPct": 50
-    },
-    {
-      "name": "Rue Du Commerce",
-      "topSellerArticles": 6025,
-      "potentialPct": 67
-    },
-    {
-      "name": "Fnac",
-      "topSellerArticles": 4949,
-      "potentialPct": 73
+      "topSellerArticles": 8421,
+      "potentialPct": 53
     },
     {
       "name": "Darty",
-      "topSellerArticles": 4452,
-      "potentialPct": 75
+      "topSellerArticles": 5875,
+      "potentialPct": 67
+    },
+    {
+      "name": "Rue Du Commerce",
+      "topSellerArticles": 5741,
+      "potentialPct": 68
+    },
+    {
+      "name": "Fnac",
+      "topSellerArticles": 5627,
+      "potentialPct": 68
     },
     {
       "name": "Carrefour",
-      "topSellerArticles": 4070,
-      "potentialPct": 78
-    },
-    {
-      "name": "Boulanger",
-      "topSellerArticles": 2073,
-      "potentialPct": 89
+      "topSellerArticles": 4085,
+      "potentialPct": 77
     },
     {
       "name": "Auchan",
-      "topSellerArticles": 1844,
-      "potentialPct": 90
+      "topSellerArticles": 2240,
+      "potentialPct": 87
+    },
+    {
+      "name": "Boulanger",
+      "topSellerArticles": 2066,
+      "potentialPct": 88
     },
     {
       "name": "Conforama",
-      "topSellerArticles": 556,
+      "topSellerArticles": 593,
       "potentialPct": 97
     },
     {
       "name": "But",
-      "topSellerArticles": 434,
+      "topSellerArticles": 358,
       "potentialPct": 98
     },
     {
       "name": "Amazon",
-      "topSellerArticles": 336,
+      "topSellerArticles": 288,
       "potentialPct": 98
     }
   ]

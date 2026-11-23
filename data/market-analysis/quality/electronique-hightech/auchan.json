@@ -1,7 +1,7 @@
 {
   "slug": "auchan",
   "name": "Auchan",
-  "articlesAnalysed": 11157,
+  "articlesAnalysed": 11298,
   "qualityScore": 60,
   "globalGrades": {
     "Aplus": 0,
@@ -17,13 +17,13 @@
       "Aplus": 11,
       "A": 7,
       "B": 11,
-      "C": 33,
+      "C": 32,
       "D": 20,
       "E": 11,
       "F": 7
     },
     "Image": {
-      "Aplus": 21,
+      "Aplus": 22,
       "A": 14,
       "B": 9,
       "C": 21,
@@ -41,7 +41,7 @@
       "F": 100
     },
     "Description": {
-      "Aplus": 32,
+      "Aplus": 33,
       "A": 9,
       "B": 6,
       "C": 8,

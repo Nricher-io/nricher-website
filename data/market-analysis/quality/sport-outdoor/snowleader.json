@@ -1,11 +1,11 @@
 {
   "slug": "snowleader",
   "name": "Snowleader",
-  "articlesAnalysed": 94063,
+  "articlesAnalysed": 95068,
   "qualityScore": 65,
   "globalGrades": {
     "Aplus": 0,
-    "A": 1,
+    "A": 2,
     "B": 13,
     "C": 57,
     "D": 19,
@@ -42,11 +42,11 @@
     },
     "Description": {
       "Aplus": 46,
-      "A": 13,
+      "A": 14,
       "B": 13,
       "C": 15,
-      "D": 6,
-      "E": 4,
+      "D": 5,
+      "E": 3,
       "F": 3
     }
   }

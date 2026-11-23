@@ -1,49 +1,49 @@
 {
   "packName": "Chaussures de trail",
-  "totalArticles": 3565,
-  "topSellersCount": 1952,
-  "topPct": 28,
-  "midPct": 29,
+  "totalArticles": 3598,
+  "topSellersCount": 1836,
+  "topPct": 27,
+  "midPct": 30,
   "lowPct": 43,
   "ranking": [
     {
       "name": "Snowleader",
-      "topSellerArticles": 2078,
-      "potentialPct": 42
-    },
-    {
-      "name": "Ekosport",
-      "topSellerArticles": 1763,
-      "potentialPct": 51
+      "topSellerArticles": 2151,
+      "potentialPct": 40
     },
     {
       "name": "Alpiniste",
-      "topSellerArticles": 1702,
+      "topSellerArticles": 1733,
+      "potentialPct": 52
+    },
+    {
+      "name": "Ekosport",
+      "topSellerArticles": 1724,
       "potentialPct": 52
     },
     {
       "name": "Hardloop",
-      "topSellerArticles": 1332,
-      "potentialPct": 63
+      "topSellerArticles": 1276,
+      "potentialPct": 65
     },
     {
       "name": "Irun",
-      "topSellerArticles": 1186,
-      "potentialPct": 67
-    },
-    {
-      "name": "Alltricks",
-      "topSellerArticles": 1161,
-      "potentialPct": 67
+      "topSellerArticles": 1139,
+      "potentialPct": 68
     },
     {
       "name": "Trekkinn",
-      "topSellerArticles": 1098,
-      "potentialPct": 69
+      "topSellerArticles": 1092,
+      "potentialPct": 70
+    },
+    {
+      "name": "Alltricks",
+      "topSellerArticles": 1079,
+      "potentialPct": 70
     },
     {
       "name": "Glisshop",
-      "topSellerArticles": 323,
+      "topSellerArticles": 318,
       "potentialPct": 91
     }
   ]
