@@ -1,145 +1,139 @@
 {
   "slug": "glisshop",
   "name": "Glisshop",
-  "priceIndex": 113,
+  "priceIndex": 114,
   "weeks": [
-    "2026-10-13",
     "2026-10-20",
     "2026-10-27",
     "2026-11-03",
     "2026-11-10",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-11-24"
   ],
   "competitorTrends": [
     {
       "name": "AllTricks",
       "piHistory": [
-        109,
         108,
         109,
         109,
         108,
-        109
+        109,
+        110
       ]
     },
     {
       "name": "Barrabes",
       "piHistory": [
-        106,
         105,
         106,
         106,
         105,
+        102,
         102
       ]
     },
     {
       "name": "Glisshop",
       "piHistory": [
-        116,
         114,
         114,
         116,
         114,
-        112
+        112,
+        115
       ]
     },
     {
       "name": "Irun",
       "piHistory": [
-        102,
         100,
         107,
         105,
         110,
-        100
+        100,
+        99
       ]
     },
     {
       "name": "Runnerinn",
       "piHistory": [
-        115,
         114,
         118,
         117,
         116,
+        109,
         109
       ]
     },
     {
       "name": "Snowinn",
       "piHistory": [
-        124,
         123,
         124,
         124,
         122,
-        114
+        114,
+        113
       ]
     },
     {
       "name": "Snowleader",
       "piHistory": [
-        108,
         107,
         105,
         105,
         103,
+        106,
         106
       ]
     },
     {
       "name": "Trekkinn",
       "piHistory": [
-        115,
         114,
         116,
         115,
         114,
+        109,
         109
       ]
     },
     {
       "name": "Zalando",
       "piHistory": [
-        97,
         92,
         94,
         93,
         94,
-        89
+        89,
+        104
       ]
     },
     {
       "name": "Ekosport",
       "piHistory": [
-        108,
         107,
         110,
         108,
         101,
-        95
+        95,
+        98
       ]
     },
     {
       "name": "Hardloop",
       "piHistory": [
-        109,
         108,
         107,
         null,
         107,
-        102
+        102,
+        106
       ]
     }
   ],
   "attractiveness": [
-    {
-      "week": "2026-10-13",
-      "cheaperPct": 13,
-      "equalPct": 7,
-      "higherPct": 80
-    },
     {
       "week": "2026-10-20",
       "cheaperPct": 16,
@@ -169,32 +163,38 @@
       "cheaperPct": 14,
       "equalPct": 7,
       "higherPct": 79
+    },
+    {
+      "week": "2026-11-24",
+      "cheaperPct": 9,
+      "equalPct": 7,
+      "higherPct": 85
     }
   ],
   "pairwise": [
     {
       "pack": "Chaussures de trail",
-      "matched": 206,
-      "priceIndex": 117,
-      "lowerPct": 1,
-      "equalPct": 2,
-      "higherPct": 97
+      "matched": 202,
+      "priceIndex": 119,
+      "lowerPct": 0,
+      "equalPct": 0,
+      "higherPct": 100
     },
     {
       "pack": "Chaussures de randonnée",
-      "matched": 397,
-      "priceIndex": 114,
-      "lowerPct": 6,
+      "matched": 384,
+      "priceIndex": 115,
+      "lowerPct": 3,
       "equalPct": 3,
-      "higherPct": 91
+      "higherPct": 94
     },
     {
       "pack": "Sac à dos",
-      "matched": 212,
-      "priceIndex": 115,
-      "lowerPct": 2,
+      "matched": 205,
+      "priceIndex": 114,
+      "lowerPct": 3,
       "equalPct": 15,
-      "higherPct": 83
+      "higherPct": 82
     },
     {
       "pack": "Veste",
@@ -206,24 +206,24 @@
     },
     {
       "pack": "T-shirt",
-      "matched": 33,
-      "priceIndex": 99,
-      "lowerPct": 30,
+      "matched": 32,
+      "priceIndex": 100,
+      "lowerPct": 28,
       "equalPct": 9,
-      "higherPct": 61
+      "higherPct": 63
     },
     {
       "pack": "Pantalon",
-      "matched": 31,
-      "priceIndex": 108,
-      "lowerPct": 13,
-      "equalPct": 19,
-      "higherPct": 68
+      "matched": 26,
+      "priceIndex": 112,
+      "lowerPct": 4,
+      "equalPct": 23,
+      "higherPct": 73
     },
     {
       "pack": "Doudoune",
       "matched": 15,
-      "priceIndex": 101,
+      "priceIndex": 100,
       "lowerPct": 20,
       "equalPct": 67,
       "higherPct": 13

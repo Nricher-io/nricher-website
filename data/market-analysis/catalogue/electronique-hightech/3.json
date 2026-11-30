@@ -1,49 +1,49 @@
 {
   "packName": "Casque audio",
-  "totalArticles": 11908,
-  "topSellersCount": 2955,
+  "totalArticles": 11561,
+  "topSellersCount": 3127,
   "topPct": 21,
   "midPct": 30,
   "lowPct": 49,
   "ranking": [
     {
       "name": "Darty",
-      "topSellerArticles": 5052,
-      "potentialPct": 58
-    },
-    {
-      "name": "Rue Du Commerce",
-      "topSellerArticles": 4307,
-      "potentialPct": 64
+      "topSellerArticles": 5091,
+      "potentialPct": 56
     },
     {
       "name": "Cdiscount",
-      "topSellerArticles": 4111,
-      "potentialPct": 65
+      "topSellerArticles": 4243,
+      "potentialPct": 63
+    },
+    {
+      "name": "Rue Du Commerce",
+      "topSellerArticles": 4235,
+      "potentialPct": 63
     },
     {
       "name": "Carrefour",
-      "topSellerArticles": 3016,
-      "potentialPct": 75
+      "topSellerArticles": 2977,
+      "potentialPct": 74
     },
     {
       "name": "Fnac",
-      "topSellerArticles": 2645,
-      "potentialPct": 78
+      "topSellerArticles": 2047,
+      "potentialPct": 82
     },
     {
       "name": "Boulanger",
-      "topSellerArticles": 1273,
+      "topSellerArticles": 1299,
       "potentialPct": 89
     },
     {
-      "name": "Auchan",
-      "topSellerArticles": 542,
-      "potentialPct": 95
+      "name": "But",
+      "topSellerArticles": 465,
+      "potentialPct": 96
     },
     {
-      "name": "But",
-      "topSellerArticles": 511,
+      "name": "Auchan",
+      "topSellerArticles": 464,
       "potentialPct": 96
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "name": "Amazon",
-      "topSellerArticles": 185,
+      "topSellerArticles": 253,
       "potentialPct": 98
     }
   ]

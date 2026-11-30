@@ -2,67 +2,61 @@
   {
     "slug": "cdiscount",
     "name": "CDiscount",
-    "articlesAnalysed": 2472,
-    "qualityScore": 82
-  },
-  {
-    "slug": "but",
-    "name": "BUT",
-    "articlesAnalysed": 4533,
-    "qualityScore": 74
+    "articlesAnalysed": 145962,
+    "qualityScore": 79
   },
   {
     "slug": "conforama",
     "name": "Conforama",
-    "articlesAnalysed": 43810,
+    "articlesAnalysed": 47972,
+    "qualityScore": 73
+  },
+  {
+    "slug": "but",
+    "name": "BUT",
+    "articlesAnalysed": 3725,
     "qualityScore": 72
   },
   {
     "slug": "carrefour",
     "name": "Carrefour",
-    "articlesAnalysed": 92977,
+    "articlesAnalysed": 91561,
     "qualityScore": 71
   },
   {
     "slug": "amazon",
     "name": "Amazon",
-    "articlesAnalysed": 223657,
-    "qualityScore": 67
-  },
-  {
-    "slug": "underdog",
-    "name": "Underdog",
-    "articlesAnalysed": 490,
-    "qualityScore": 66
+    "articlesAnalysed": 8298,
+    "qualityScore": 68
   },
   {
     "slug": "fnac",
     "name": "Fnac",
-    "articlesAnalysed": 33751,
+    "articlesAnalysed": 32720,
     "qualityScore": 64
   },
   {
     "slug": "boulanger",
     "name": "Boulanger",
-    "articlesAnalysed": 20870,
+    "articlesAnalysed": 20053,
     "qualityScore": 61
-  },
-  {
-    "slug": "auchan",
-    "name": "Auchan",
-    "articlesAnalysed": 11298,
-    "qualityScore": 60
   },
   {
     "slug": "darty",
     "name": "Darty",
-    "articlesAnalysed": 172881,
-    "qualityScore": 59
+    "articlesAnalysed": 167344,
+    "qualityScore": 60
+  },
+  {
+    "slug": "auchan",
+    "name": "Auchan",
+    "articlesAnalysed": 10929,
+    "qualityScore": 60
   },
   {
     "slug": "rue-du-commerce",
     "name": "Rue du Commerce",
-    "articlesAnalysed": 59277,
+    "articlesAnalysed": 58403,
     "qualityScore": 59
   }
 ]

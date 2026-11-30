@@ -1,29 +1,29 @@
 {
   "slug": "trekkinn",
   "name": "Trekkinn",
-  "articlesAnalysed": 22431,
+  "articlesAnalysed": 20906,
   "qualityScore": 77,
   "globalGrades": {
     "Aplus": 3,
     "A": 16,
-    "B": 43,
-    "C": 32,
-    "D": 4,
-    "E": 2,
+    "B": 42,
+    "C": 33,
+    "D": 5,
+    "E": 1,
     "F": 0
   },
   "criteriaGrades": {
     "Titre": {
       "Aplus": 51,
-      "A": 17,
+      "A": 16,
       "B": 14,
-      "C": 17,
+      "C": 18,
       "D": 1,
       "E": 0,
       "F": 0
     },
     "Image": {
-      "Aplus": 72,
+      "Aplus": 71,
       "A": 9,
       "B": 7,
       "C": 4,
@@ -33,12 +33,12 @@
     },
     "Vidéo": {
       "Aplus": 0,
-      "A": 11,
+      "A": 10,
       "B": 0,
       "C": 0,
       "D": 0,
       "E": 0,
-      "F": 89
+      "F": 90
     },
     "Description": {
       "Aplus": 17,

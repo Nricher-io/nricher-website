@@ -3,133 +3,133 @@
   "name": "Stateside",
   "priceIndex": 86,
   "weeks": [
-    "2026-10-13",
     "2026-10-20",
     "2026-10-27",
     "2026-11-03",
     "2026-11-10",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-11-24"
   ],
   "competitorTrends": [
     {
       "name": "AllTricks",
       "piHistory": [
-        109,
         108,
         109,
         109,
         108,
-        109
+        109,
+        110
       ]
     },
     {
       "name": "Barrabes",
       "piHistory": [
-        106,
         105,
         106,
         106,
         105,
+        102,
         102
       ]
     },
     {
       "name": "Glisshop",
       "piHistory": [
-        116,
         114,
         114,
         116,
         114,
-        112
+        112,
+        115
       ]
     },
     {
       "name": "Irun",
       "piHistory": [
-        102,
         100,
         107,
         105,
         110,
-        100
+        100,
+        99
       ]
     },
     {
       "name": "Runnerinn",
       "piHistory": [
-        115,
         114,
         118,
         117,
         116,
+        109,
         109
       ]
     },
     {
       "name": "Snowinn",
       "piHistory": [
-        124,
         123,
         124,
         124,
         122,
-        114
+        114,
+        113
       ]
     },
     {
       "name": "Snowleader",
       "piHistory": [
-        108,
         107,
         105,
         105,
         103,
+        106,
         106
       ]
     },
     {
       "name": "Trekkinn",
       "piHistory": [
-        115,
         114,
         116,
         115,
         114,
+        109,
         109
       ]
     },
     {
       "name": "Zalando",
       "piHistory": [
-        97,
         92,
         94,
         93,
         94,
-        89
+        89,
+        104
       ]
     },
     {
       "name": "Ekosport",
       "piHistory": [
-        108,
         107,
         110,
         108,
         101,
-        95
+        95,
+        98
       ]
     },
     {
       "name": "Hardloop",
       "piHistory": [
-        109,
         108,
         107,
         null,
         107,
-        102
+        102,
+        106
       ]
     }
   ],

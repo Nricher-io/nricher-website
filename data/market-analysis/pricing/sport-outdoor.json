@@ -2,113 +2,113 @@
   {
     "slug": "sports-partners",
     "name": "Sports Partners",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 89,
-    "priceIndex": 84
+    "articlesAnalysed": 11810,
+    "articlesMatched": 72,
+    "priceIndex": 83
   },
   {
     "slug": "stateside",
     "name": "Stateside",
-    "articlesAnalysed": 12090,
+    "articlesAnalysed": 11810,
     "articlesMatched": 1,
     "priceIndex": 86
   },
   {
     "slug": "ekosport",
     "name": "Ekosport",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 3962,
+    "articlesAnalysed": 11810,
+    "articlesMatched": 3854,
     "priceIndex": 90
   },
   {
     "slug": "ekwip",
     "name": "Ekwip",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 6,
-    "priceIndex": 93
-  },
-  {
-    "slug": "shopinclub",
-    "name": "Shopinclub",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 13,
-    "priceIndex": 96
-  },
-  {
-    "slug": "shopping-factory",
-    "name": "Shopping Factory",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 56,
+    "articlesAnalysed": 11810,
+    "articlesMatched": 3,
     "priceIndex": 97
+  },
+  {
+    "slug": "zalando",
+    "name": "Zalando",
+    "articlesAnalysed": 11810,
+    "articlesMatched": 2374,
+    "priceIndex": 100
   },
   {
     "slug": "irun",
     "name": "Irun",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 1848,
+    "articlesAnalysed": 11810,
+    "articlesMatched": 1748,
+    "priceIndex": 100
+  },
+  {
+    "slug": "shopping-factory",
+    "name": "Shopping Factory",
+    "articlesAnalysed": 11810,
+    "articlesMatched": 46,
     "priceIndex": 100
   },
   {
     "slug": "hardloop",
     "name": "Hardloop",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 4184,
-    "priceIndex": 101
-  },
-  {
-    "slug": "zalando",
-    "name": "Zalando",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 3001,
-    "priceIndex": 101
-  },
-  {
-    "slug": "snowleader",
-    "name": "Snowleader",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 6892,
-    "priceIndex": 102
+    "articlesAnalysed": 11810,
+    "articlesMatched": 4156,
+    "priceIndex": 103
   },
   {
     "slug": "barrabes",
     "name": "Barrabes",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 5065,
+    "articlesAnalysed": 11810,
+    "articlesMatched": 4941,
     "priceIndex": 106
   },
   {
-    "slug": "runnerinn",
-    "name": "Runnerinn",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 1046,
-    "priceIndex": 106
+    "slug": "snowleader",
+    "name": "Snowleader",
+    "articlesAnalysed": 11810,
+    "articlesMatched": 6652,
+    "priceIndex": 107
   },
   {
     "slug": "trekkinn",
     "name": "Trekkinn",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 4625,
+    "articlesAnalysed": 11810,
+    "articlesMatched": 4534,
+    "priceIndex": 107
+  },
+  {
+    "slug": "shopinclub",
+    "name": "Shopinclub",
+    "articlesAnalysed": 11810,
+    "articlesMatched": 7,
     "priceIndex": 107
   },
   {
     "slug": "alltricks",
     "name": "Alltricks",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 2508,
+    "articlesAnalysed": 11810,
+    "articlesMatched": 2131,
+    "priceIndex": 108
+  },
+  {
+    "slug": "runnerinn",
+    "name": "Runnerinn",
+    "articlesAnalysed": 11810,
+    "articlesMatched": 1019,
     "priceIndex": 108
   },
   {
     "slug": "snowinn",
     "name": "Snowinn",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 294,
-    "priceIndex": 109
+    "articlesAnalysed": 11810,
+    "articlesMatched": 287,
+    "priceIndex": 111
   },
   {
     "slug": "glisshop",
     "name": "Glisshop",
-    "articlesAnalysed": 12090,
-    "articlesMatched": 947,
-    "priceIndex": 113
+    "articlesAnalysed": 11810,
+    "articlesMatched": 917,
+    "priceIndex": 114
   }
 ]

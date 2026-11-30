@@ -1,64 +1,64 @@
 {
   "packName": "Télévision",
-  "totalArticles": 4216,
-  "topSellersCount": 1494,
-  "topPct": 25,
-  "midPct": 29,
+  "totalArticles": 4189,
+  "topSellersCount": 1425,
+  "topPct": 24,
+  "midPct": 30,
   "lowPct": 46,
   "ranking": [
     {
       "name": "Fnac",
-      "topSellerArticles": 2000,
+      "topSellerArticles": 1955,
       "potentialPct": 53
     },
     {
       "name": "Carrefour",
-      "topSellerArticles": 1427,
+      "topSellerArticles": 1410,
       "potentialPct": 66
     },
     {
-      "name": "Darty",
-      "topSellerArticles": 1358,
-      "potentialPct": 68
+      "name": "Cdiscount",
+      "topSellerArticles": 1401,
+      "potentialPct": 67
     },
     {
-      "name": "Cdiscount",
-      "topSellerArticles": 1350,
+      "name": "Darty",
+      "topSellerArticles": 1345,
       "potentialPct": 68
     },
     {
       "name": "Rue Du Commerce",
-      "topSellerArticles": 1060,
-      "potentialPct": 75
+      "topSellerArticles": 1025,
+      "potentialPct": 76
     },
     {
       "name": "Boulanger",
-      "topSellerArticles": 757,
+      "topSellerArticles": 744,
       "potentialPct": 82
     },
     {
       "name": "Conforama",
-      "topSellerArticles": 547,
+      "topSellerArticles": 560,
       "potentialPct": 87
     },
     {
       "name": "Auchan",
-      "topSellerArticles": 420,
+      "topSellerArticles": 410,
       "potentialPct": 90
     },
     {
       "name": "But",
-      "topSellerArticles": 325,
-      "potentialPct": 92
+      "topSellerArticles": 303,
+      "potentialPct": 93
     },
     {
       "name": "Amazon",
-      "topSellerArticles": 51,
-      "potentialPct": 99
+      "topSellerArticles": 65,
+      "potentialPct": 98
     },
     {
       "name": "Underdog",
-      "topSellerArticles": 36,
+      "topSellerArticles": 44,
       "potentialPct": 99
     }
   ]

@@ -1,21 +1,21 @@
 {
   "slug": "darty",
   "name": "Darty",
-  "articlesAnalysed": 172881,
-  "qualityScore": 59,
+  "articlesAnalysed": 167344,
+  "qualityScore": 60,
   "globalGrades": {
     "Aplus": 0,
-    "A": 8,
-    "B": 6,
-    "C": 40,
+    "A": 10,
+    "B": 7,
+    "C": 37,
     "D": 20,
     "E": 18,
     "F": 9
   },
   "criteriaGrades": {
     "Titre": {
-      "Aplus": 64,
-      "A": 7,
+      "Aplus": 63,
+      "A": 8,
       "B": 6,
       "C": 9,
       "D": 6,
@@ -23,7 +23,7 @@
       "F": 3
     },
     "Image": {
-      "Aplus": 10,
+      "Aplus": 11,
       "A": 4,
       "B": 44,
       "C": 9,
@@ -41,13 +41,13 @@
       "F": 100
     },
     "Description": {
-      "Aplus": 14,
-      "A": 2,
+      "Aplus": 16,
+      "A": 3,
       "B": 3,
       "C": 4,
       "D": 2,
       "E": 2,
-      "F": 73
+      "F": 70
     }
   }
 }

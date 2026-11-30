@@ -1,35 +1,35 @@
 {
   "slug": "snowleader-ch",
   "name": "Snowleader CH",
-  "articlesAnalysed": 91011,
-  "qualityScore": 58,
+  "articlesAnalysed": 12795,
+  "qualityScore": 49,
   "globalGrades": {
     "Aplus": 0,
     "A": 0,
-    "B": 5,
-    "C": 42,
-    "D": 29,
-    "E": 15,
-    "F": 9
+    "B": 2,
+    "C": 25,
+    "D": 25,
+    "E": 19,
+    "F": 28
   },
   "criteriaGrades": {
     "Titre": {
       "Aplus": 0,
       "A": 1,
-      "B": 2,
-      "C": 10,
-      "D": 17,
-      "E": 25,
-      "F": 44
+      "B": 1,
+      "C": 8,
+      "D": 13,
+      "E": 21,
+      "F": 57
     },
     "Image": {
-      "Aplus": 34,
-      "A": 17,
+      "Aplus": 16,
+      "A": 12,
       "B": 16,
-      "C": 12,
+      "C": 15,
       "D": 0,
-      "E": 10,
-      "F": 11
+      "E": 15,
+      "F": 25
     },
     "Vidéo": {
       "Aplus": 0,
@@ -41,13 +41,13 @@
       "F": 100
     },
     "Description": {
-      "Aplus": 46,
-      "A": 14,
-      "B": 13,
+      "Aplus": 33,
+      "A": 10,
+      "B": 11,
       "C": 15,
-      "D": 5,
-      "E": 3,
-      "F": 4
+      "D": 8,
+      "E": 7,
+      "F": 17
     }
   }
 }

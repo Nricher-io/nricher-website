@@ -1,35 +1,35 @@
 {
   "slug": "hardloop",
   "name": "Hardloop",
-  "articlesAnalysed": 2471,
-  "qualityScore": 83,
+  "articlesAnalysed": 90,
+  "qualityScore": 67,
   "globalGrades": {
     "Aplus": 0,
-    "A": 45,
-    "B": 42,
-    "C": 10,
-    "D": 3,
-    "E": 0,
-    "F": 0
+    "A": 6,
+    "B": 30,
+    "C": 29,
+    "D": 27,
+    "E": 3,
+    "F": 6
   },
   "criteriaGrades": {
     "Titre": {
-      "Aplus": 31,
-      "A": 29,
-      "B": 31,
-      "C": 9,
-      "D": 0,
+      "Aplus": 44,
+      "A": 22,
+      "B": 13,
+      "C": 14,
+      "D": 6,
       "E": 0,
       "F": 0
     },
     "Image": {
-      "Aplus": 45,
-      "A": 25,
-      "B": 17,
-      "C": 5,
+      "Aplus": 9,
+      "A": 4,
+      "B": 11,
+      "C": 14,
       "D": 0,
-      "E": 4,
-      "F": 3
+      "E": 20,
+      "F": 41
     },
     "Vidéo": {
       "Aplus": 0,
@@ -41,13 +41,13 @@
       "F": 100
     },
     "Description": {
-      "Aplus": 88,
-      "A": 6,
-      "B": 3,
-      "C": 0,
-      "D": 0,
-      "E": 0,
-      "F": 2
+      "Aplus": 47,
+      "A": 4,
+      "B": 8,
+      "C": 9,
+      "D": 2,
+      "E": 12,
+      "F": 18
     }
   }
 }

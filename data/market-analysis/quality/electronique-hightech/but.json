@@ -1,35 +1,35 @@
 {
   "slug": "but",
   "name": "BUT",
-  "articlesAnalysed": 4533,
-  "qualityScore": 74,
+  "articlesAnalysed": 3725,
+  "qualityScore": 72,
   "globalGrades": {
     "Aplus": 0,
-    "A": 24,
-    "B": 28,
-    "C": 31,
+    "A": 23,
+    "B": 23,
+    "C": 32,
     "D": 11,
-    "E": 4,
-    "F": 3
+    "E": 7,
+    "F": 4
   },
   "criteriaGrades": {
     "Titre": {
-      "Aplus": 30,
-      "A": 9,
-      "B": 13,
-      "C": 28,
-      "D": 11,
-      "E": 6,
+      "Aplus": 33,
+      "A": 8,
+      "B": 12,
+      "C": 24,
+      "D": 12,
+      "E": 7,
       "F": 3
     },
     "Image": {
-      "Aplus": 60,
-      "A": 11,
+      "Aplus": 55,
+      "A": 12,
       "B": 8,
-      "C": 6,
+      "C": 7,
       "D": 0,
       "E": 7,
-      "F": 9
+      "F": 11
     },
     "Vidéo": {
       "Aplus": 0,
@@ -41,13 +41,13 @@
       "F": 100
     },
     "Description": {
-      "Aplus": 47,
-      "A": 11,
-      "B": 11,
-      "C": 10,
-      "D": 5,
+      "Aplus": 40,
+      "A": 10,
+      "B": 10,
+      "C": 13,
+      "D": 6,
       "E": 5,
-      "F": 12
+      "F": 16
     }
   }
 }

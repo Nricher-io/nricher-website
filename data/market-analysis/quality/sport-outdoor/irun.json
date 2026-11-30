@@ -1,7 +1,7 @@
 {
   "slug": "irun",
   "name": "Irun",
-  "articlesAnalysed": 69800,
+  "articlesAnalysed": 69308,
   "qualityScore": 32,
   "globalGrades": {
     "Aplus": 0,
@@ -9,7 +9,7 @@
     "B": 0,
     "C": 0,
     "D": 0,
-    "E": 10,
+    "E": 11,
     "F": 89
   },
   "criteriaGrades": {
@@ -19,7 +19,7 @@
       "B": 0,
       "C": 0,
       "D": 3,
-      "E": 13,
+      "E": 12,
       "F": 85
     },
     "Image": {

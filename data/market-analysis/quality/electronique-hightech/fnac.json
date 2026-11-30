@@ -1,7 +1,7 @@
 {
   "slug": "fnac",
   "name": "Fnac",
-  "articlesAnalysed": 33751,
+  "articlesAnalysed": 32720,
   "qualityScore": 64,
   "globalGrades": {
     "Aplus": 0,
@@ -25,8 +25,8 @@
     "Image": {
       "Aplus": 15,
       "A": 3,
-      "B": 40,
-      "C": 10,
+      "B": 39,
+      "C": 9,
       "D": 0,
       "E": 10,
       "F": 23
@@ -44,10 +44,10 @@
       "Aplus": 25,
       "A": 7,
       "B": 6,
-      "C": 9,
+      "C": 8,
       "D": 7,
       "E": 6,
-      "F": 40
+      "F": 41
     }
   }
 }

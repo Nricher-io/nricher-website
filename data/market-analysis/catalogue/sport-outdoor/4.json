@@ -1,49 +1,49 @@
 {
   "packName": "T-shirt",
-  "totalArticles": 5284,
-  "topSellersCount": 1332,
-  "topPct": 19,
-  "midPct": 26,
-  "lowPct": 55,
+  "totalArticles": 5274,
+  "topSellersCount": 1147,
+  "topPct": 17,
+  "midPct": 27,
+  "lowPct": 56,
   "ranking": [
     {
       "name": "Snowleader",
-      "topSellerArticles": 2261,
+      "topSellerArticles": 2244,
       "potentialPct": 57
     },
     {
       "name": "Alpiniste",
-      "topSellerArticles": 1985,
-      "potentialPct": 62
+      "topSellerArticles": 1938,
+      "potentialPct": 63
     },
     {
       "name": "Hardloop",
-      "topSellerArticles": 1285,
-      "potentialPct": 76
+      "topSellerArticles": 1316,
+      "potentialPct": 75
     },
     {
       "name": "Ekosport",
-      "topSellerArticles": 1202,
+      "topSellerArticles": 1191,
       "potentialPct": 77
     },
     {
       "name": "Trekkinn",
-      "topSellerArticles": 1101,
+      "topSellerArticles": 1089,
       "potentialPct": 79
     },
     {
       "name": "Alltricks",
-      "topSellerArticles": 582,
-      "potentialPct": 89
+      "topSellerArticles": 534,
+      "potentialPct": 90
     },
     {
       "name": "Irun",
-      "topSellerArticles": 457,
-      "potentialPct": 91
+      "topSellerArticles": 444,
+      "potentialPct": 92
     },
     {
       "name": "Glisshop",
-      "topSellerArticles": 67,
+      "topSellerArticles": 66,
       "potentialPct": 99
     }
   ]

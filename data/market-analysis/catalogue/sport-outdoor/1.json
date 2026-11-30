@@ -1,49 +1,49 @@
 {
   "packName": "Chaussures de randonnée",
-  "totalArticles": 5864,
-  "topSellersCount": 3037,
-  "topPct": 29,
+  "totalArticles": 5788,
+  "topSellersCount": 3164,
+  "topPct": 31,
   "midPct": 32,
-  "lowPct": 39,
+  "lowPct": 37,
   "ranking": [
     {
       "name": "Snowleader",
-      "topSellerArticles": 3670,
-      "potentialPct": 37
+      "topSellerArticles": 3573,
+      "potentialPct": 38
     },
     {
       "name": "Alpiniste",
-      "topSellerArticles": 2904,
+      "topSellerArticles": 2874,
       "potentialPct": 50
     },
     {
       "name": "Hardloop",
-      "topSellerArticles": 2538,
-      "potentialPct": 57
+      "topSellerArticles": 2526,
+      "potentialPct": 56
     },
     {
       "name": "Ekosport",
-      "topSellerArticles": 1954,
-      "potentialPct": 67
+      "topSellerArticles": 1941,
+      "potentialPct": 66
     },
     {
       "name": "Trekkinn",
-      "topSellerArticles": 1845,
-      "potentialPct": 69
+      "topSellerArticles": 1827,
+      "potentialPct": 68
     },
     {
       "name": "Alltricks",
-      "topSellerArticles": 1080,
-      "potentialPct": 82
+      "topSellerArticles": 804,
+      "potentialPct": 86
     },
     {
       "name": "Irun",
-      "topSellerArticles": 672,
+      "topSellerArticles": 635,
       "potentialPct": 89
     },
     {
       "name": "Glisshop",
-      "topSellerArticles": 565,
+      "topSellerArticles": 552,
       "potentialPct": 90
     }
   ]

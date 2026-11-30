@@ -1,32 +1,32 @@
 {
   "slug": "ekosport",
   "name": "Ekosport",
-  "articlesAnalysed": 9767,
+  "articlesAnalysed": 9481,
   "qualityScore": 65,
   "globalGrades": {
     "Aplus": 0,
     "A": 2,
     "B": 16,
-    "C": 52,
-    "D": 21,
-    "E": 7,
+    "C": 51,
+    "D": 22,
+    "E": 8,
     "F": 2
   },
   "criteriaGrades": {
     "Titre": {
-      "Aplus": 4,
+      "Aplus": 3,
       "A": 4,
       "B": 10,
       "C": 39,
       "D": 25,
-      "E": 14,
+      "E": 15,
       "F": 4
     },
     "Image": {
-      "Aplus": 46,
+      "Aplus": 45,
       "A": 18,
       "B": 11,
-      "C": 9,
+      "C": 10,
       "D": 0,
       "E": 10,
       "F": 6
@@ -41,12 +41,12 @@
       "F": 100
     },
     "Description": {
-      "Aplus": 19,
+      "Aplus": 18,
       "A": 14,
       "B": 19,
       "C": 24,
       "D": 11,
-      "E": 5,
+      "E": 6,
       "F": 8
     }
   }

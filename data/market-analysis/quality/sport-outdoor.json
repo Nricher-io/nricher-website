@@ -2,55 +2,55 @@
   {
     "slug": "alpiniste",
     "name": "Alpiniste",
-    "articlesAnalysed": 44706,
+    "articlesAnalysed": 44001,
     "qualityScore": 87
-  },
-  {
-    "slug": "hardloop",
-    "name": "Hardloop",
-    "articlesAnalysed": 2471,
-    "qualityScore": 83
-  },
-  {
-    "slug": "alltricks",
-    "name": "Alltricks",
-    "articlesAnalysed": 63,
-    "qualityScore": 82
   },
   {
     "slug": "trekkinn",
     "name": "Trekkinn",
-    "articlesAnalysed": 22431,
+    "articlesAnalysed": 20906,
     "qualityScore": 77
+  },
+  {
+    "slug": "alltricks",
+    "name": "Alltricks",
+    "articlesAnalysed": 371,
+    "qualityScore": 76
+  },
+  {
+    "slug": "hardloop",
+    "name": "Hardloop",
+    "articlesAnalysed": 90,
+    "qualityScore": 67
   },
   {
     "slug": "glisshop",
     "name": "Glisshop",
-    "articlesAnalysed": 29621,
+    "articlesAnalysed": 27830,
     "qualityScore": 66
   },
   {
     "slug": "ekosport",
     "name": "Ekosport",
-    "articlesAnalysed": 9767,
+    "articlesAnalysed": 9481,
     "qualityScore": 65
   },
   {
     "slug": "snowleader",
     "name": "Snowleader",
-    "articlesAnalysed": 95068,
+    "articlesAnalysed": 93356,
     "qualityScore": 65
   },
   {
     "slug": "snowleader-ch",
     "name": "Snowleader CH",
-    "articlesAnalysed": 91011,
-    "qualityScore": 58
+    "articlesAnalysed": 12795,
+    "qualityScore": 49
   },
   {
     "slug": "irun",
     "name": "Irun",
-    "articlesAnalysed": 69800,
+    "articlesAnalysed": 69308,
     "qualityScore": 32
   }
 ]

@@ -1,49 +1,49 @@
 {
   "packName": "Veste",
-  "totalArticles": 4525,
-  "topSellersCount": 1531,
-  "topPct": 25,
-  "midPct": 28,
-  "lowPct": 47,
+  "totalArticles": 4448,
+  "topSellersCount": 1556,
+  "topPct": 26,
+  "midPct": 26,
+  "lowPct": 48,
   "ranking": [
     {
       "name": "Snowleader",
-      "topSellerArticles": 2038,
+      "topSellerArticles": 2013,
       "potentialPct": 55
     },
     {
       "name": "Hardloop",
-      "topSellerArticles": 1636,
+      "topSellerArticles": 1622,
       "potentialPct": 64
     },
     {
       "name": "Alpiniste",
-      "topSellerArticles": 1212,
-      "potentialPct": 73
+      "topSellerArticles": 1176,
+      "potentialPct": 74
     },
     {
       "name": "Ekosport",
-      "topSellerArticles": 954,
+      "topSellerArticles": 930,
       "potentialPct": 79
     },
     {
       "name": "Trekkinn",
-      "topSellerArticles": 925,
-      "potentialPct": 80
+      "topSellerArticles": 914,
+      "potentialPct": 79
     },
     {
       "name": "Alltricks",
-      "topSellerArticles": 621,
-      "potentialPct": 86
+      "topSellerArticles": 563,
+      "potentialPct": 87
     },
     {
       "name": "Irun",
-      "topSellerArticles": 199,
+      "topSellerArticles": 186,
       "potentialPct": 96
     },
     {
       "name": "Glisshop",
-      "topSellerArticles": 59,
+      "topSellerArticles": 56,
       "potentialPct": 99
     }
   ]

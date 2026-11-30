@@ -1,53 +1,53 @@
 {
   "slug": "cdiscount",
   "name": "CDiscount",
-  "articlesAnalysed": 2472,
-  "qualityScore": 82,
+  "articlesAnalysed": 145962,
+  "qualityScore": 79,
   "globalGrades": {
-    "Aplus": 24,
-    "A": 19,
-    "B": 34,
-    "C": 15,
-    "D": 5,
+    "Aplus": 11,
+    "A": 24,
+    "B": 32,
+    "C": 23,
+    "D": 6,
     "E": 2,
     "F": 1
   },
   "criteriaGrades": {
     "Titre": {
-      "Aplus": 82,
-      "A": 4,
-      "B": 3,
-      "C": 5,
-      "D": 2,
-      "E": 3,
+      "Aplus": 78,
+      "A": 6,
+      "B": 4,
+      "C": 6,
+      "D": 3,
+      "E": 2,
       "F": 1
     },
     "Image": {
-      "Aplus": 60,
+      "Aplus": 41,
       "A": 9,
-      "B": 12,
-      "C": 5,
+      "B": 22,
+      "C": 8,
       "D": 0,
-      "E": 3,
-      "F": 10
+      "E": 6,
+      "F": 14
     },
     "Vidéo": {
-      "Aplus": 90,
-      "A": 10,
+      "Aplus": 40,
+      "A": 5,
       "B": 0,
       "C": 0,
       "D": 0,
       "E": 0,
-      "F": 0
+      "F": 55
     },
     "Description": {
-      "Aplus": 23,
-      "A": 5,
-      "B": 5,
-      "C": 8,
-      "D": 7,
-      "E": 10,
-      "F": 42
+      "Aplus": 35,
+      "A": 7,
+      "B": 7,
+      "C": 11,
+      "D": 9,
+      "E": 9,
+      "F": 22
     }
   }
 }

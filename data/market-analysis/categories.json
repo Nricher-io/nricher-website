@@ -46,44 +46,44 @@
         "name": "Ekwip"
       },
       {
-        "slug": "shopinclub",
-        "name": "Shopinclub"
-      },
-      {
-        "slug": "shopping-factory",
-        "name": "Shopping Factory"
+        "slug": "zalando",
+        "name": "Zalando"
       },
       {
         "slug": "irun",
         "name": "Irun"
       },
       {
+        "slug": "shopping-factory",
+        "name": "Shopping Factory"
+      },
+      {
         "slug": "hardloop",
         "name": "Hardloop"
-      },
-      {
-        "slug": "zalando",
-        "name": "Zalando"
-      },
-      {
-        "slug": "snowleader",
-        "name": "Snowleader"
       },
       {
         "slug": "barrabes",
         "name": "Barrabes"
       },
       {
-        "slug": "runnerinn",
-        "name": "Runnerinn"
+        "slug": "snowleader",
+        "name": "Snowleader"
       },
       {
         "slug": "trekkinn",
         "name": "Trekkinn"
       },
       {
+        "slug": "shopinclub",
+        "name": "Shopinclub"
+      },
+      {
         "slug": "alltricks",
         "name": "Alltricks"
+      },
+      {
+        "slug": "runnerinn",
+        "name": "Runnerinn"
       },
       {
         "slug": "snowinn",
@@ -100,16 +100,16 @@
         "name": "Alpiniste"
       },
       {
-        "slug": "hardloop",
-        "name": "Hardloop"
+        "slug": "trekkinn",
+        "name": "Trekkinn"
       },
       {
         "slug": "alltricks",
         "name": "Alltricks"
       },
       {
-        "slug": "trekkinn",
-        "name": "Trekkinn"
+        "slug": "hardloop",
+        "name": "Hardloop"
       },
       {
         "slug": "glisshop",
@@ -157,28 +157,36 @@
     "name": "Électronique & High-Tech",
     "companies": [
       {
-        "slug": "as-discount",
-        "name": "As Discount"
-      },
-      {
-        "slug": "leasi",
-        "name": "Leasi"
-      },
-      {
         "slug": "shopfrance26",
         "name": "Shopfrance26"
       },
       {
-        "slug": "multishop",
-        "name": "Multishop"
+        "slug": "as-discount",
+        "name": "As Discount"
+      },
+      {
+        "slug": "monsieurplus",
+        "name": "Monsieurplus"
       },
       {
         "slug": "zenkaa",
         "name": "Zenkaa"
       },
       {
+        "slug": "multishop",
+        "name": "Multishop"
+      },
+      {
         "slug": "kiatoo",
         "name": "Kiatoo"
+      },
+      {
+        "slug": "digital-bay",
+        "name": "Digital Bay"
+      },
+      {
+        "slug": "icoza",
+        "name": "Icoza"
       },
       {
         "slug": "la-boutique-du-net",
@@ -189,12 +197,20 @@
         "name": "Topbiz"
       },
       {
-        "slug": "darty",
-        "name": "Darty"
+        "slug": "house-partners",
+        "name": "House Partners"
       },
       {
-        "slug": "icoza",
-        "name": "Icoza"
+        "slug": "2kings",
+        "name": "2kings"
+      },
+      {
+        "slug": "super10count",
+        "name": "Super10count"
+      },
+      {
+        "slug": "darty",
+        "name": "Darty"
       },
       {
         "slug": "gpasplus",
@@ -205,32 +221,20 @@
         "name": "Easylounge"
       },
       {
-        "slug": "house-partners",
-        "name": "House Partners"
-      },
-      {
-        "slug": "2kings",
-        "name": "2kings"
-      },
-      {
-        "slug": "infopavon",
-        "name": "Infopavon"
-      },
-      {
-        "slug": "sedatech",
-        "name": "Sedatech"
+        "slug": "auchan",
+        "name": "Auchan"
       },
       {
         "slug": "zoomici",
         "name": "Zoomici"
       },
       {
-        "slug": "auchan",
-        "name": "Auchan"
+        "slug": "infopavon",
+        "name": "Infopavon"
       },
       {
-        "slug": "procomponentes",
-        "name": "Procomponentes"
+        "slug": "carrefour",
+        "name": "Carrefour"
       },
       {
         "slug": "boulanger",
@@ -245,20 +249,12 @@
         "name": "Rps Technologies"
       },
       {
-        "slug": "carrefour",
-        "name": "Carrefour"
+        "slug": "cdiscount",
+        "name": "Cdiscount"
       },
       {
         "slug": "ldlc",
         "name": "LDLC"
-      },
-      {
-        "slug": "ecofone",
-        "name": "Ecofone"
-      },
-      {
-        "slug": "cdiscount",
-        "name": "Cdiscount"
       },
       {
         "slug": "alloccaz",
@@ -273,8 +269,12 @@
         "name": "Altyk"
       },
       {
-        "slug": "monsieurplus",
-        "name": "Monsieurplus"
+        "slug": "ecofone",
+        "name": "Ecofone"
+      },
+      {
+        "slug": "taotaolestore",
+        "name": "Taotaolestore"
       }
     ],
     "qualityCompanies": [
@@ -283,12 +283,12 @@
         "name": "CDiscount"
       },
       {
-        "slug": "but",
-        "name": "BUT"
-      },
-      {
         "slug": "conforama",
         "name": "Conforama"
+      },
+      {
+        "slug": "but",
+        "name": "BUT"
       },
       {
         "slug": "carrefour",
@@ -299,10 +299,6 @@
         "name": "Amazon"
       },
       {
-        "slug": "underdog",
-        "name": "Underdog"
-      },
-      {
         "slug": "fnac",
         "name": "Fnac"
       },
@@ -311,12 +307,12 @@
         "name": "Boulanger"
       },
       {
-        "slug": "auchan",
-        "name": "Auchan"
-      },
-      {
         "slug": "darty",
         "name": "Darty"
+      },
+      {
+        "slug": "auchan",
+        "name": "Auchan"
       },
       {
         "slug": "rue-du-commerce",
